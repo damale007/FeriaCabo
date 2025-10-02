@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="FeriaCabo2013.exe" version="1.0.0.0" publicKeyToken="0b32f772151e72ef" language="neutral" processorArchitecture="x86" type="win32" />
+  <description asmv2:iconFile="1377561103_49627.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="FeriaCabo2013" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+    <commandLine file="FeriaCabo2013.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet version="1" class="System.Security.NamedPermissionSet" Name="LocalIntranet" Description="Default rights given to applications on the local intranet" Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!-- Opciones del manifiesto UAC
+             Si quiere cambiar el nivel del Control de cuentas de usuario de Windows reemplace el 
+             nodo requestedExecutionLevel por uno de los siguientes.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+            Especificar el elemento requestedExecutionLevel deshabilitará la virtualización de archivos y registros. 
+            Quite este elemento si la aplicación necesita esta virtualización para la compatibilidad
+            con versiones anteriores.
+        -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="FeriaCabo2013.exe" size="891816">
+      <assemblyIdentity name="FeriaCabo2013" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>J0UG66RKby1x1bg5ItjD4teAye2H7Vga1Qw2APbVauM=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="1377561103_49627.ico" size="117924">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>BHz2D5y4O/nG4C6rOwtIrtFulUxk2a/9Ljd8vLn+78w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="FeriaCabo2013.exe.config" size="1455">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>y7hpguKd5i2+uc7A1tp62USMOu9Uc37wFveLwK+AFNc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- Una lista de las versiones de Windows en la que se ha probado esta aplicación y
+           con la que se ha diseñado para que trabaje. Quite la marca de comentario de los elementos adecuados y Windows seleccionará 
+           automáticamente el entorno más compatible. -->
+      <!-- Windows Vista -->
+      <!--<supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}" />-->
+      <!-- Windows 7 -->
+      <!--<supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}" />-->
+      <!-- Windows 8 -->
+      <!--<supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}" />-->
+      <!-- Windows 8.1 -->
+      <!--<supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}" />-->
+      <!-- Windows 10 -->
+      <!--<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" />-->
+    </application>
+  </compatibility>
+<publisherIdentity name="CN=DAMALE\damal" issuerKeyHash="96b417c030df44e77c3c1377bef9f820d0243a97" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>9+qpfx6FO6ewIW6uiVKayy2sNH5yXmK6I7b/nYNWEX0=</DigestValue></Reference></SignedInfo><SignatureValue>opl13/o5V+l3sCL9ygtag9jZELLabDmVpLdiSbDKzNKte4UOGnv2hz7Y7skdniDTWQ95ptzgpEYPCYz216zY7+qjMnJDnTslSGmLwMxWazN7vo1eZLlTBm1tPCVZ/OScC2JRAvx5xNxPUNiIVx1pzzsVDIoIvU2MQIyvEkCx2vA=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>wPlpENoTUNhXz3PbZyo7/xREwZVSxIaTIFTy+PN9SVrMTZXl5qWT99QSvclOa0G2ipfof1Aqz5xP/dnTPFj4BZmYetdpz5AhJ2YttHkXxEkrrN2a+HAOS60pK+XE5hnFpk0bBL+z4fzV65a+ctK3mT0gRTbwAooO7MqxX8ximrU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="7d1156839dffb623ba625e727e34ac2dcb9a5289ae6e21b0a73b851e7fa9eaf7" Description="" Url=""><as:assemblyIdentity name="FeriaCabo2013.exe" version="1.0.0.0" publicKeyToken="0b32f772151e72ef" language="neutral" processorArchitecture="x86" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DAMALE\damal</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>6hY9jjn7sMlFWh9ITxM6d8F1iyZaSOl5eDgZryjYX90=</DigestValue></Reference></SignedInfo><SignatureValue>YDkent5oFV6CYiKUtTx4jN2YVhIS1GYyZxXGutdNm1Q2QmaBIBc0HFQVvvWuoTObEB856PYYWUu2jHAsxIY3vZIOeuC4EDyrsQIbbElKBjsFlnB4K4e2inOjQfnHJf8jNTYTJTKqlKE6iuch63SAzvBn/bz8ehRVrhloD/OAZBM=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>wPlpENoTUNhXz3PbZyo7/xREwZVSxIaTIFTy+PN9SVrMTZXl5qWT99QSvclOa0G2ipfof1Aqz5xP/dnTPFj4BZmYetdpz5AhJ2YttHkXxEkrrN2a+HAOS60pK+XE5hnFpk0bBL+z4fzV65a+ctK3mT0gRTbwAooO7MqxX8ximrU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIByTCCATKgAwIBAgIQXWF/M5tF15dMm8sgm+eImDANBgkqhkiG9w0BAQsFADAjMSEwHwYDVQQDHhgARABBAE0AQQBMAEUAXABkAGEAbQBhAGwwHhcNMjQwOTIwMTM0NDI4WhcNMjUwOTIwMTk0NDI4WjAjMSEwHwYDVQQDHhgARABBAE0AQQBMAEUAXABkAGEAbQBhAGwwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMD5aRDaE1DYV89z22cqO/8URMGVUsSGkyBU8vjzfUlazE2V5ealk/fUEr3JTmtBtoqX6H9QKs+cT/3Z0zxY+AWZmHrXac+QISdmLbR5F8RJK6zdmvhwDkutKSvlxOYZxaZNGwS/s+H81euWvnLSt5k9IEU28AKKDuzKsV/MYpq1AgMBAAEwDQYJKoZIhvcNAQELBQADgYEAj+BfSOetFotMlzk/9DUeztcMKf6OC/F7KRSTPoWHfJW0HImU4/63M5+zTkmJT4TonIYaOsuwFfR79WHKFs3ZFKqalwEdZw4Zzq0FsYJWaYMFCZGpAgJpqPjLuqR4erzRslEEgTZsh+kZ5Os2yJXpqubaAeFZL3b2pepcFDv9Ips=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
